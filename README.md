@@ -1,0 +1,2 @@
+# servidor-lock
+my friendos
